@@ -101,7 +101,7 @@ Edita el archivo .env con tu editor de texto. Usa esta estructura:
 
 ```dotenv
 GEMINI_API_KEY=TU_CLAVE_AQUI
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 Reemplaza TU_CLAVE_AQUI por tu clave real. El identificador del modelo es configurable: si no está disponible, elige uno compatible con generación de contenido de la lista oficial.
