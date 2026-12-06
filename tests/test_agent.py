@@ -11,7 +11,7 @@ class AgentTests(unittest.TestCase):
 
     def test_initializes_model(self):
         self.client.chats.create.assert_called_once()
-        self.assertEqual(self.client.chats.create.call_args.kwargs["model"], "gemini-2.5-flash")
+        self.assertEqual(self.client.chats.create.call_args.kwargs["model"], "gemini-3.5-flash-lite")
 
     def test_response(self):
         self.client.chats.create.return_value.send_message.return_value.text = "Respuesta de prueba"
